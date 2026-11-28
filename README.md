@@ -1,7 +1,8 @@
 # Titanic Survival Prediction
 
-Supervised learning project for the Kaggle competition [Titanic - Machine Learning from Disaster](https://www.kaggle.com/competitions/titanic).
-https://www.kaggle.com/code/maryammahmoudi16/titanic-survival-prediction-supervised-learning
+Supervised learning project for the Kaggle competition [Titanic - Machine Learning from Disaster]
+ (https://www.kaggle.com/competitions/titanic).
+**Kaggle Notebook:** https://www.kaggle.com/code/maryammahmoudi16/titanic-survival-prediction-supervised-learning
 ## Project Overview
 Binary classification: predict whether a passenger survived based on features such as sex, age, ticket class, and fare.
 
